@@ -46,6 +46,9 @@ brew = {
 
         "gh", # Github cli
 
+        "zls",
+        "zig",
+
         "posting@beta", # TUI postman, but better
         "go",
         "delve", # Debugger for go
