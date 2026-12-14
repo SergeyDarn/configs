@@ -38,6 +38,8 @@ export PATH="$HOME/go/bin:$PATH"
 # Needed for uv tools (sqlit-tui)
 export PATH="$HOME/.local/bin:$PATH"
 
+export PATH="$HOME/Library/Python/3.9/bin:$PATH"
+
 ## cd to dir you're at when closing yazi + zoxide
 function y() {
 	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
