@@ -51,7 +51,6 @@ brew = {
 
         "posting@beta", # TUI postman, but better
         "go",
-        "delve", # Debugger for go
         "slides", # Presentation in the terminal from a markdown file
         "tlrc", # tldr
         "deno",
